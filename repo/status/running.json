@@ -1,0 +1,38 @@
+{
+  "/etc/issue.net": "Ubuntu 24.04.5 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/local/lib/android/sdk/build-tools/37.0.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/hostedtoolcache/Python/3.12.16/x64/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1798389401262,
+  "failedBuilds": {},
+  "jarsigner": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/jarsigner",
+  "keytool": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/keytool",
+  "needsUpdate": [
+    "tech.nulljsfx.remote.daws",
+    "tech.nulljsfx.remote.mixers"
+  ],
+  "noPackages": [
+    "tech.nulljsfx.remote.daws",
+    "tech.nulljsfx.remote.mixers"
+  ],
+  "noUpdateCheck": [
+    "tech.nulljsfx.remote.daws",
+    "tech.nulljsfx.remote.mixers"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1798389395061,
+    "index.make repo": 1798389397916,
+    "prepare_apps repo": 1798389397152,
+    "process_apks": 1798389395061,
+    "read_added_date_from_all_apks": 1798389397152,
+    "remove_apks": 1798389397151,
+    "scan_repo_files": 1798389397151
+  },
+  "startTimestamp": 1798389394000,
+  "subcommand": "update"
+}
